@@ -1,13 +1,14 @@
-# Hookly Studio — Official Windows Releases
+# Hookly Studio â€” Official Windows Releases
 
-**Hookly Studio** is a local-first Windows AI video clipping studio for creators, streamers, and podcasters. Turn long YouTube videos or local OBS recordings into 1080p vertical Shorts right on your PC — with zero cloud upload wait and 1-tap phone approval.
+**Hookly Studio** is a local-first Windows AI video clipping studio for creators, streamers, and podcasters. Turn long YouTube videos or local OBS recordings into 1080p vertical Shorts right on your PC â€” with zero cloud upload wait and 1-tap phone approval.
 
 - **Official Website:** https://hookly-studio.pages.dev/
-- **Discord Community:** https://discord.gg/RREvxFn5j
+- **Discord Community:** https://discord.gg/7cAJnZ2c7N
+- **Facebook Page:** https://www.facebook.com/profile.php?id=61597183837544
 - **Instagram:** https://www.instagram.com/hookly.studio_official/
 - **Support:** hooklystudio.support@gmail.com
 
-## Latest Release — v1.1.0 (Engine v4)
+## Latest Release â€” v1.1.0 (Engine v4)
 Download **`HooklyStudio-Setup-v1.1.0.exe`** from the [Releases](https://github.com/andreipajarillaga69-wq/hookly-studio/releases/latest) page.
 
 ### What's Inside v1.1.0
